@@ -1735,3 +1735,86 @@ export const ginnyCopy: Record<Language, GinnyCopy> = {
     passwordMismatch: "Le password non corrispondono.",
   },
 };
+
+export const homeIntroCopy = {
+  "en": {
+    "headline": "I’ve always loved learning. Curiosity got me building.",
+    "story": "Hi, I’m Ginny. I built my first website for fun because I wanted to see if I could do it. I enjoyed it so much that I took a web development course and kept building. Now I make small apps, explore AI tools, and look for ways to automate everyday tasks.",
+    "experience": "I bring 15+ years of experience in international business development, sales, and account management, including hands-on experience with Salesforce. When I see a process that could work better, I like to understand where people get stuck, try a solution, and keep improving it. I’m looking to bring that approach to CRM, reporting, and business operations.",
+    "projects": "View my projects",
+    "skills": [
+      [
+        "CRM & Salesforce",
+        "I can help organize customer information, improve sales follow-ups, and build Salesforce Flows for routine tasks."
+      ],
+      [
+        "Data & reporting",
+        "I can turn sales and customer data into reports and dashboards that help a team see what needs attention."
+      ],
+      [
+        "AI, automation & apps",
+        "I build and test small tools for everyday problems, like a mobile survey or a prototype that simplifies a manual workflow."
+      ]
+    ]
+  },
+  "de": {
+    "headline": "Ich habe schon immer gern gelernt. Meine Neugier hat mich zum Entwickeln gebracht.",
+    "story": "Hallo, ich bin Ginny. Meine erste Website habe ich aus Spaß gebaut, weil ich wissen wollte, ob ich es kann. Es hat mir so gut gefallen, dass ich einen Kurs in Webentwicklung gemacht und weitergebaut habe. Heute entwickle ich kleine Apps, probiere KI-Tools aus und suche nach Möglichkeiten, Alltagsaufgaben zu automatisieren.",
+    "experience": "Ich bringe über 15 Jahre Erfahrung in internationaler Geschäftsentwicklung, Vertrieb und Kundenbetreuung mit, darunter praktische Erfahrung mit Salesforce. Wenn ein Prozess besser laufen könnte, schaue ich zuerst, wo es hakt. Dann probiere ich eine Lösung aus und verbessere sie Schritt für Schritt. So möchte ich auch in CRM, Reporting und Business Operations arbeiten.",
+    "projects": "Meine Projekte ansehen",
+    "skills": [
+      [
+        "CRM & Salesforce",
+        "Ich helfe dabei, Kundendaten zu organisieren, die Nachverfolgung im Vertrieb zu verbessern und Routineaufgaben mit Salesforce Flows zu automatisieren."
+      ],
+      [
+        "Daten & Reporting",
+        "Ich erstelle Berichte und Dashboards aus Vertriebs- und Kundendaten, damit Teams sehen, wo Handlungsbedarf besteht."
+      ],
+      [
+        "KI, Automatisierung & Apps",
+        "Ich entwickle und teste kleine Tools für den Alltag, etwa eine mobile Umfrage oder einen Prototyp für einen einfacheren Arbeitsablauf."
+      ]
+    ]
+  },
+  "fr": {
+    "headline": "J’ai toujours aimé apprendre. Ma curiosité m’a donné envie de créer.",
+    "story": "Bonjour, je suis Ginny. J’ai créé mon premier site web pour le plaisir, pour voir si j’en étais capable. Ça m’a tellement plu que j’ai suivi une formation en développement web et continué à créer. Aujourd’hui, je développe de petites applications, j’explore les outils d’IA et je cherche à automatiser des tâches du quotidien.",
+    "experience": "J’ai plus de 15 ans d’expérience en développement commercial international, en vente et en gestion de comptes, avec une pratique de Salesforce. Quand un processus pourrait mieux fonctionner, je cherche à comprendre où ça coince, puis je teste et j’améliore une solution. Je souhaite apporter cette approche au CRM, au reporting et aux opérations.",
+    "projects": "Voir mes projets",
+    "skills": [
+      [
+        "CRM et Salesforce",
+        "J’aide à organiser les données clients, à améliorer le suivi commercial et à automatiser les tâches courantes avec Salesforce Flow."
+      ],
+      [
+        "Données et reporting",
+        "Je transforme les données commerciales et clients en rapports et tableaux de bord pour aider les équipes à voir ce qui demande leur attention."
+      ],
+      [
+        "IA, automatisation et applications",
+        "Je crée et teste de petits outils pour des besoins concrets, comme un questionnaire sur mobile ou un prototype qui simplifie un processus manuel."
+      ]
+    ]
+  },
+  "it": {
+    "headline": "Mi è sempre piaciuto imparare. La curiosità mi ha spinta a creare.",
+    "story": "Ciao, sono Ginny. Ho creato il mio primo sito web per divertimento, perché volevo vedere se ci riuscivo. Mi è piaciuto così tanto che ho seguito un corso di sviluppo web e ho continuato a creare. Oggi sviluppo piccole app, esploro strumenti di IA e cerco modi per automatizzare le attività quotidiane.",
+    "experience": "Ho oltre 15 anni di esperienza nello sviluppo commerciale internazionale, nelle vendite e nella gestione dei clienti, con esperienza pratica in Salesforce. Quando un processo può funzionare meglio, cerco di capire dove ci si blocca, provo una soluzione e continuo a migliorarla. Vorrei portare questo approccio al CRM, al reporting e alle attività operative.",
+    "projects": "Guarda i miei progetti",
+    "skills": [
+      [
+        "CRM e Salesforce",
+        "Posso aiutare a organizzare i dati dei clienti, migliorare il follow-up commerciale e creare Salesforce Flow per le attività di routine."
+      ],
+      [
+        "Dati e reporting",
+        "Trasformo i dati di vendita e dei clienti in report e dashboard per aiutare i team a capire dove intervenire."
+      ],
+      [
+        "IA, automazione e app",
+        "Creo e testo piccoli strumenti per problemi quotidiani, come un sondaggio per smartphone o un prototipo che semplifica un processo manuale."
+      ]
+    ]
+  }
+} as const;

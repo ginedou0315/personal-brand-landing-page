@@ -2,7 +2,6 @@ import { personalVideoCopy } from "@/lib/portfolio-copy";
 import { portraitAsset, tindacoAsset, cvAsset } from "@/lib/site-assets";
 import { Link } from "@tanstack/react-router";
 import {
-  ArrowDown,
   ArrowUpRight,
   BarChart3,
   BriefcaseBusiness,
@@ -40,6 +39,7 @@ import {
 } from "@/lib/portfolio-content";
 import {
   ginnyCopy,
+  homeIntroCopy,
   languageSearch,
   languages,
   portfolioCopy,
@@ -52,7 +52,7 @@ const capabilityIcons = [UsersRound, Database, Sparkles];
 
 export function HomeHero({ lang }: { lang: Language }) {
   const c = portfolioCopy[lang];
-  const [activeProof, setActiveProof] = useState(0);
+  const home = homeIntroCopy[lang];
   return (
     <>
         <header id="top" className="brand-hero relative scroll-mt-24 ">
@@ -71,10 +71,13 @@ export function HomeHero({ lang }: { lang: Language }) {
                   <span className="font-script font-normal name-gradient">Ginelle Doubek</span>
                 </h1>
                 <p className="hero-enter hero-delay-1 mt-4 max-w-3xl font-display text-2xl leading-snug sm:text-4xl">
-                  {c.headline}
+                  {home.headline}
                 </p>
                 <p className="hero-enter hero-delay-2 mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
-                  {c.intro}
+                  {home.story}
+                </p>
+                <p className="hero-enter hero-delay-2 mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
+                  {home.experience}
                 </p>
                 <div className="hero-enter hero-delay-3 mt-7 flex flex-col gap-3 sm:flex-row">
                   <Button
@@ -94,8 +97,8 @@ export function HomeHero({ lang }: { lang: Language }) {
                     className="h-auto whitespace-normal py-3.5"
                   >
                     <Link to="/projects" search={{ lang }}>
-                      {c.projectTitle}
-                      <ArrowDown />
+                      {home.projects}
+                      <ArrowUpRight />
                     </Link>
                   </Button>
                 </div>
@@ -120,32 +123,20 @@ export function HomeHero({ lang }: { lang: Language }) {
             </div>
           </div>
           <div className="border-t border-border">
-            <div className="page-width grid gap-0 sm:grid-cols-3">
-              {c.proof.map(([years, label], i) => (
-                <Button
-                  key={i}
-                  variant="ghost"
-                  onClick={() => setActiveProof(i)}
-                  aria-pressed={activeProof === i}
-                  aria-controls="proof-detail"
-                  className={`experience-cell h-auto min-h-24 items-center justify-start gap-4 whitespace-normal rounded-none border-b border-border py-5 text-left sm:border-b-0 ${activeProof === i ? "is-selected" : ""}`}
-                >
-                  <span className="shrink-0 font-display text-2xl text-primary">{years}</span>
-                  <span className="max-w-40 text-xs leading-relaxed">{label}</span>
-                </Button>
-              ))}
-            </div>
+            <ul className="page-width grid gap-4 py-5 md:grid-cols-3">
+              {home.skills.map(([title, description], index) => {
+                const Icon = capabilityIcons[index] ?? Database;
+                return (
+                  <li key={title} className="rounded-lg border border-border bg-card p-5">
+                    <Icon aria-hidden="true" className="mb-3 size-5 text-primary" />
+                    <h2 className="font-display text-xl">{title}</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{description}</p>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </header>
-        <div className="page-width">
-          <p
-            id="proof-detail"
-            aria-live="polite"
-            className="py-4 text-xs leading-relaxed text-muted-foreground"
-          >
-            {c.proof[activeProof]?.[2]}
-          </p>
-        </div>
     </>
   );
 }
