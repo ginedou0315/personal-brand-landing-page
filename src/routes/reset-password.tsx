@@ -3,7 +3,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { supabase } from "@/integrations/supabase/client";
+import { getConfiguredSupabase } from "@/integrations/supabase/client";
 import { ginnyCopy, languageSearch } from "@/lib/portfolio-copy";
 
 export const Route = createFileRoute("/reset-password")({
@@ -44,6 +44,11 @@ function ResetPasswordPage() {
     setError("");
     if (password !== confirmation) {
       setError(c.passwordMismatch);
+      return;
+    }
+    const supabase = getConfiguredSupabase();
+    if (!supabase) {
+      setError("Password reset is temporarily unavailable.");
       return;
     }
     setBusy(true);
