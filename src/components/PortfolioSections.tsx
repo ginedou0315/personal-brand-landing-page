@@ -181,43 +181,6 @@ export function FeaturedCaseStudy({ lang }: { lang: Language }) {
   );
 }
 
-export function Capabilities({ lang }: { lang: Language }) {
-  const c = portfolioCopy[lang];
-  return (
-    <>
-        <section id="capabilities" className="scroll-mt-24 border-t border-border">
-          <div className="page-width section-space">
-            <p className="section-kicker">{c.capabilityKicker}</p>
-            <h2 className="section-heading">{c.capabilityTitle}</h2>
-            <div className="mt-10 grid gap-8 md:grid-cols-3">
-              {c.capabilities.map(([title, text], i) => {
-                const Icon = capabilityIcons[i] ?? Database;
-                return (
-                  <div key={title} className="border-t border-border pt-5">
-                    <div className="flex items-center justify-between">
-                      <Icon className="size-6 text-primary" />
-                      <span className="text-xs text-muted-foreground">0{i + 1}</span>
-                    </div>
-                    <h3 className="mt-5 font-sans text-lg font-semibold">{title}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{text}</p>
-                  </div>
-                );
-              })}
-            </div>
-            <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-border pt-6">
-              {c.strengths.map((strength) => (
-                <li key={strength} className="flex items-center gap-2 text-xs">
-                  <Check className="size-3 text-primary" />
-                  {strength}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-    </>
-  );
-}
-
 export function GinnySection({ lang }: { lang: Language }) {
   const c = portfolioCopy[lang];
   return (

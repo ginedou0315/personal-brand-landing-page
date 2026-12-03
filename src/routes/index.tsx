@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { NextPage, SiteShell } from "@/components/SiteShell";
-import { Capabilities, FeaturedCaseStudy, GinnySection, HomeAbout, HomeHero } from "@/components/PortfolioSections";
+import { FeaturedCaseStudy, GinnySection, HomeAbout, HomeHero } from "@/components/PortfolioSections";
 import { languageSearch } from "@/lib/portfolio-copy";
 import { pageHead } from "@/lib/site-pages";
 
@@ -17,7 +17,6 @@ function Index() {
       <HomeHero lang={lang} />
       <HomeAbout lang={lang} />
       <FeaturedCaseStudy lang={lang} />
-      <Capabilities lang={lang} />
       <GinnySection lang={lang} />
       <NextPage to="resume" />
     </SiteShell>
