@@ -1738,9 +1738,15 @@ export const ginnyCopy: Record<Language, GinnyCopy> = {
 
 export const homeIntroCopy = {
   "en": {
-    "headline": "I’ve always loved learning. Curiosity got me building.",
+    "headline": "Powered by Curiosity. Built for Impact.",
     "story": "Hi, I’m Ginny. I built my first website for fun because I wanted to see if I could do it. I enjoyed it so much that I took a web development course and kept building. Now I make small apps, explore AI tools, and look for ways to automate everyday tasks.",
-    "experience": "I bring 15+ years of experience in international business development, sales, and account management, including hands-on experience with Salesforce. When I see a process that could work better, I like to understand where people get stuck, try a solution, and keep improving it. I’m looking to bring that approach to CRM, reporting, and business operations.",
+    experience: "I bring 15+ years of experience in business development, sales, data management, and project coordination. I’m applying that experience to business analysis, Salesforce, and automation to make everyday work simpler.",
+    caseStudy: "View my case study",
+    availability: "Open to part-time roles and returnships in business analysis, CRM, and process improvement · Aargau / Zurich",
+    sports: "Outside work, I love playing tennis, running, and getting out on the cross-country ski trails in winter. I also enjoy Pilates Reformer.",
+    caseTitle: "Helping jewelry customers compare ring sizes",
+    caseBody: "I built a ring-size finder for GwelsNLuxus to make it easier to compare European, US, and Japanese sizes, including odd-numbered EU sizes. I’d like to see whether it helps customers choose a size with fewer questions.",
+    demo: "Try the ring-size finder",
     "projects": "View my projects",
     "skills": [
       [
@@ -1758,9 +1764,15 @@ export const homeIntroCopy = {
     ]
   },
   "de": {
-    "headline": "Ich habe schon immer gern gelernt. Meine Neugier hat mich zum Entwickeln gebracht.",
+    "headline": "Powered by Curiosity. Built for Impact.",
     "story": "Hallo, ich bin Ginny. Meine erste Website habe ich aus Spaß gebaut, weil ich wissen wollte, ob ich es kann. Es hat mir so gut gefallen, dass ich einen Kurs in Webentwicklung gemacht und weitergebaut habe. Heute entwickle ich kleine Apps, probiere KI-Tools aus und suche nach Möglichkeiten, Alltagsaufgaben zu automatisieren.",
-    "experience": "Ich bringe über 15 Jahre Erfahrung in internationaler Geschäftsentwicklung, Vertrieb und Kundenbetreuung mit, darunter praktische Erfahrung mit Salesforce. Wenn ein Prozess besser laufen könnte, schaue ich zuerst, wo es hakt. Dann probiere ich eine Lösung aus und verbessere sie Schritt für Schritt. So möchte ich auch in CRM, Reporting und Business Operations arbeiten.",
+    experience: "Ich bringe über 15 Jahre Erfahrung in Geschäftsentwicklung, Vertrieb, Datenmanagement und Projektkoordination mit. Diese Erfahrung setze ich in der Business-Analyse, in Salesforce und in der Automatisierung ein, um den Arbeitsalltag einfacher zu machen.",
+    caseStudy: "Meine Fallstudie ansehen",
+    availability: "Offen für Teilzeitstellen und Wiedereinstiegsprogramme in Business-Analyse, CRM und Prozessverbesserung · Aargau / Zürich",
+    sports: "In meiner Freizeit spiele ich gerne Tennis, gehe laufen und bin im Winter auf der Loipe unterwegs. Auch Reformer-Pilates macht mir viel Spaß.",
+    caseTitle: "Ringgrößen für Schmuckkundinnen und -kunden vergleichbar machen",
+    caseBody: "Für GwelsNLuxus habe ich einen Ringgrößen-Finder entwickelt. Er erleichtert den Vergleich von EU-, US- und japanischen Größen, auch bei ungeraden EU-Größen. Als Nächstes möchte ich prüfen, ob dadurch weniger Fragen zur Größenwahl entstehen.",
+    demo: "Ringgrößen-Finder ausprobieren",
     "projects": "Meine Projekte ansehen",
     "skills": [
       [
@@ -1778,9 +1790,15 @@ export const homeIntroCopy = {
     ]
   },
   "fr": {
-    "headline": "J’ai toujours aimé apprendre. Ma curiosité m’a donné envie de créer.",
+    "headline": "Powered by Curiosity. Built for Impact.",
     "story": "Bonjour, je suis Ginny. J’ai créé mon premier site web pour le plaisir, pour voir si j’en étais capable. Ça m’a tellement plu que j’ai suivi une formation en développement web et continué à créer. Aujourd’hui, je développe de petites applications, j’explore les outils d’IA et je cherche à automatiser des tâches du quotidien.",
-    "experience": "J’ai plus de 15 ans d’expérience en développement commercial international, en vente et en gestion de comptes, avec une pratique de Salesforce. Quand un processus pourrait mieux fonctionner, je cherche à comprendre où ça coince, puis je teste et j’améliore une solution. Je souhaite apporter cette approche au CRM, au reporting et aux opérations.",
+    experience: "J’ai plus de 15 ans d’expérience en développement commercial, vente, gestion des données et coordination de projets. Je mets cette expérience au service de l’analyse métier, de Salesforce et de l’automatisation pour simplifier le travail au quotidien.",
+    caseStudy: "Voir mon étude de cas",
+    availability: "Ouverte aux postes à temps partiel et aux programmes de retour à l’emploi en analyse métier, CRM et amélioration des processus · Argovie / Zurich",
+    sports: "En dehors du travail, j’aime jouer au tennis, courir et faire du ski de fond en hiver. Je pratique aussi le Pilates Reformer.",
+    caseTitle: "Aider les clients à comparer les tailles de bague",
+    caseBody: "Pour GwelsNLuxus, j’ai créé un outil de comparaison des tailles européennes, américaines et japonaises, y compris les tailles européennes impaires. J’aimerais voir s’il aide les clients à choisir leur taille avec moins de questions.",
+    demo: "Essayer le guide des tailles",
     "projects": "Voir mes projets",
     "skills": [
       [
@@ -1798,9 +1816,15 @@ export const homeIntroCopy = {
     ]
   },
   "it": {
-    "headline": "Mi è sempre piaciuto imparare. La curiosità mi ha spinta a creare.",
+    "headline": "Powered by Curiosity. Built for Impact.",
     "story": "Ciao, sono Ginny. Ho creato il mio primo sito web per divertimento, perché volevo vedere se ci riuscivo. Mi è piaciuto così tanto che ho seguito un corso di sviluppo web e ho continuato a creare. Oggi sviluppo piccole app, esploro strumenti di IA e cerco modi per automatizzare le attività quotidiane.",
-    "experience": "Ho oltre 15 anni di esperienza nello sviluppo commerciale internazionale, nelle vendite e nella gestione dei clienti, con esperienza pratica in Salesforce. Quando un processo può funzionare meglio, cerco di capire dove ci si blocca, provo una soluzione e continuo a migliorarla. Vorrei portare questo approccio al CRM, al reporting e alle attività operative.",
+    experience: "Ho oltre 15 anni di esperienza nello sviluppo commerciale, nelle vendite, nella gestione dei dati e nel coordinamento di progetti. Applico questa esperienza all’analisi aziendale, a Salesforce e all’automazione per semplificare il lavoro quotidiano.",
+    caseStudy: "Guarda il mio caso di studio",
+    availability: "Disponibile per ruoli part-time e programmi di reinserimento in analisi aziendale, CRM e miglioramento dei processi · Argovia / Zurigo",
+    sports: "Fuori dal lavoro mi piace giocare a tennis, correre e fare sci di fondo in inverno. Mi piace anche il Pilates Reformer.",
+    caseTitle: "Aiutare i clienti a confrontare le misure degli anelli",
+    caseBody: "Per GwelsNLuxus ho creato uno strumento per confrontare le misure europee, statunitensi e giapponesi, comprese le misure europee dispari. Vorrei capire se aiuta i clienti a scegliere la misura con meno domande.",
+    demo: "Prova lo strumento",
     "projects": "Guarda i miei progetti",
     "skills": [
       [

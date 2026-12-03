@@ -74,9 +74,6 @@ export function HomeHero({ lang }: { lang: Language }) {
                   {home.headline}
                 </p>
                 <p className="hero-enter hero-delay-2 mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
-                  {home.story}
-                </p>
-                <p className="hero-enter hero-delay-2 mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
                   {home.experience}
                 </p>
                 <div className="hero-enter hero-delay-3 mt-7 flex flex-col gap-3 sm:flex-row">
@@ -85,8 +82,8 @@ export function HomeHero({ lang }: { lang: Language }) {
                     size="lg"
                     className="button-interactive h-auto whitespace-normal py-3.5"
                   >
-                    <a href={LINKEDIN} target="_blank" rel="noreferrer">
-                      {c.connect}
+                    <a href="#case-study">
+                      {home.caseStudy}
                       <ArrowUpRight />
                     </a>
                   </Button>
@@ -96,14 +93,14 @@ export function HomeHero({ lang }: { lang: Language }) {
                     size="lg"
                     className="h-auto whitespace-normal py-3.5"
                   >
-                    <Link to="/projects" search={{ lang }}>
-                      {home.projects}
+                    <a href={LINKEDIN} target="_blank" rel="noreferrer">
+                      {c.connect}
                       <ArrowUpRight />
-                    </Link>
+                    </a>
                   </Button>
                 </div>
                 <p className="mt-6 max-w-2xl text-xs leading-relaxed text-muted-foreground">
-                  {c.availability}
+                  {home.availability}
                 </p>
               </div>
               <div className="hero-enter hero-delay-2">
@@ -138,6 +135,49 @@ export function HomeHero({ lang }: { lang: Language }) {
           </div>
         </header>
     </>
+  );
+}
+
+export function HomeAbout({ lang }: { lang: Language }) {
+  const home = homeIntroCopy[lang];
+  const aboutLabel = siteCopy[lang].pages.about.label;
+  return (
+    <section id="about-me" aria-labelledby="home-about-title" className="scroll-mt-24 border-t border-border">
+      <div className="page-width py-10 sm:py-14">
+        <h2 id="home-about-title" className="section-heading">{aboutLabel}</h2>
+        <div className="mt-5 grid gap-4 text-base leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-10">
+          <p>{home.story}</p>
+          <p>{home.sports}</p>
+        </div>
+        <Link to="/about" search={{ lang }} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline">
+          {portfolioCopy[lang].storyKicker}
+          <ArrowUpRight aria-hidden="true" className="size-4" />
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+export function FeaturedCaseStudy({ lang }: { lang: Language }) {
+  const home = homeIntroCopy[lang];
+  return (
+    <section id="case-study" aria-labelledby="case-study-title" className="scroll-mt-24 border-t border-border">
+      <div className="page-width py-10 sm:py-14">
+        <h2 id="case-study-title" className="section-heading">{home.caseTitle}</h2>
+        <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">{home.caseBody}</p>
+        <div className="mt-5 flex flex-wrap items-center gap-4">
+          <Button asChild>
+            <a href="https://gwelsnluxusringsizer.netlify.app/" target="_blank" rel="noreferrer">
+              {home.demo}
+              <ArrowUpRight aria-hidden="true" />
+            </a>
+          </Button>
+          <Button asChild variant="outline">
+            <Link to="/projects" search={{ lang }}>{home.projects}</Link>
+          </Button>
+        </div>
+      </div>
+    </section>
   );
 }
 
