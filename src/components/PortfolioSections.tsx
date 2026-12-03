@@ -163,6 +163,7 @@ export function FeaturedCaseStudy({ lang }: { lang: Language }) {
   return (
     <section id="case-study" aria-labelledby="case-study-title" className="scroll-mt-24 border-t border-border">
       <div className="page-width py-10 sm:py-14">
+        <p className="section-kicker">{home.caseLabel}</p>
         <h2 id="case-study-title" className="section-heading">{home.caseTitle}</h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">{home.caseBody}</p>
         <div className="mt-5 flex flex-wrap items-center gap-4">
