@@ -101,9 +101,9 @@ export const projectLinks = [
 
 export const otherProjectLinks = [
   {
-    id: "basic-web",
-    title: "Basic Web Development Project",
-    url: "https://www.shecodes.io/cohorts/2212/projects/2468393",
+    id: "dsurvey",
+    title: "DSurvey Application",
+    url: "https://dsurvey-ginelle.glazeddawn64.chatgpt.site/",
   },
   {
     id: "python",
