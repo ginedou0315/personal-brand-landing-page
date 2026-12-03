@@ -71,7 +71,7 @@ export function HomeHero({ lang }: { lang: Language }) {
                   <span className="font-script font-normal name-gradient">Ginelle Doubek</span>
                 </h1>
                 <p className="hero-enter hero-delay-1 mt-4 max-w-3xl font-display text-2xl leading-snug sm:text-4xl">
-                  {home.headline}
+                  {home.headline} <span aria-hidden="true">✨</span>
                 </p>
                 <p className="hero-enter hero-delay-2 mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
                   {home.experience}
@@ -144,10 +144,10 @@ export function HomeAbout({ lang }: { lang: Language }) {
   return (
     <section id="about-me" aria-labelledby="home-about-title" className="scroll-mt-24 border-t border-border">
       <div className="page-width py-10 sm:py-14">
-        <h2 id="home-about-title" className="section-heading">{aboutLabel}</h2>
+        <h2 id="home-about-title" className="section-heading">{aboutLabel} <span aria-hidden="true">💛</span></h2>
         <div className="mt-5 grid gap-4 text-base leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-10">
           <p>{home.story}</p>
-          <p>{home.sports}</p>
+          <p>{home.sports} <span aria-hidden="true">🎾 🏃‍♀️ 🎿</span></p>
         </div>
         <Link to="/about" search={{ lang }} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline">
           {portfolioCopy[lang].storyKicker}
@@ -163,7 +163,7 @@ export function FeaturedCaseStudy({ lang }: { lang: Language }) {
   return (
     <section id="case-study" aria-labelledby="case-study-title" className="scroll-mt-24 border-t border-border">
       <div className="page-width py-10 sm:py-14">
-        <p className="section-kicker">{home.caseLabel}</p>
+        <p className="section-kicker">{home.caseLabel} <span aria-hidden="true">💎</span></p>
         <h2 id="case-study-title" className="section-heading">{home.caseTitle}</h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">{home.caseBody}</p>
         <div className="mt-5 flex flex-wrap items-center gap-4">
