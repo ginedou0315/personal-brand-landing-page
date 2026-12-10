@@ -15,4 +15,5 @@ export const siteAssets = { portraitAsset, tindacoAsset, advancedPython, advance
 
 // KalenDaria booking app (Google Apps Script web app, github.com/ginedou0315/CalendarApp).
 // Paste the "Web app URL" from Apps Script → Deploy here. Leave empty to show the "coming soon" note.
-export const KALENDARIA_URL: string = "";
+export const KALENDARIA_URL: string =
+  "https://script.google.com/macros/s/AKfycbwc2WUN0Ppsa5LWzD2l5ytH7tGxE6QyF8A7FXkJ-aFR2NPDtStSoJGXSFF3So14N8BG/exec";
