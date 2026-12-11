@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { NextPage, PageHeader, SiteShell } from "@/components/SiteShell";
 import { ContactSection } from "@/components/PortfolioSections";
+import { BookingSection } from "@/components/BookingSection";
 import { languageSearch } from "@/lib/portfolio-copy";
 import { pageHead, siteCopy } from "@/lib/site-pages";
 
@@ -18,6 +19,7 @@ function Page() {
     <SiteShell page="contact">
       <PageHeader kicker="Ginelle Doubek" title={s.pages.contact.label} />
       <ContactSection lang={lang} />
+      <BookingSection lang={lang} />
     </SiteShell>
   );
 }
