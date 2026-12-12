@@ -96,7 +96,7 @@ export const projectLinks = [
   { id: "weather-forecast", url: "https://ginnys-weather-forecast-project.netlify.app/" },
   { id: "recipe-ai", url: "https://ginnysrecipegenerator.netlify.app/" },
   { id: "travel-website", url: "https://travel-prague-website.netlify.app/" },
-  { id: "puzzle-peg-cross", url: "https://fascinating-jelly-9525db.netlify.app/" },
+  { id: "puzzle-peg-cross", url: "https://puzzle-peg-cross.netlify.app/" },
 ] as const;
 
 export const otherProjectLinks = [
