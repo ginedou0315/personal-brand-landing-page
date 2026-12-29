@@ -568,7 +568,11 @@
   .lang-select select {
     flex: 1; min-width: 0; min-height: 2.5rem; padding-right: 1.2rem; appearance: none; cursor: pointer;
     background: transparent; border: none; outline: none; font-size: 0.8rem; font-weight: 600; color: var(--color-foreground);
+    /* The site is dark, so the browser should draw the open list in dark colours too */
+    color-scheme: dark;
   }
+  .lang-select option { background-color: var(--color-card); color: var(--color-foreground); }
+  .lang-select option:checked { background-color: var(--color-secondary); color: var(--color-foreground); font-weight: 700; }
   .lang-select::after {
     content: ""; position: absolute; right: 0.7rem; width: 0.4rem; height: 0.4rem; pointer-events: none;
     border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-25%) rotate(45deg);
