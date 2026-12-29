@@ -94,7 +94,7 @@ export const projectLinks = [
   { id: "world-clock", url: "https://ephemeral-pasca-7021d5.netlify.app/" },
   { id: "weather-app", url: "https://ginnys-weather-app.netlify.app/" },
   { id: "weather-forecast", url: "https://ginnys-weather-forecast-project.netlify.app/" },
-  { id: "recipe-ai", url: "https://ginnysrecipegenerator.netlify.app/" },
+  { id: "recipe-ai", url: "https://simplerecipeai.netlify.app/" },
   { id: "travel-website", url: "https://travel-prague-website.netlify.app/" },
   { id: "puzzle-peg-cross", url: "https://puzzle-peg-cross.netlify.app/" },
 ] as const;
