@@ -1,15 +1,17 @@
-import { Link, useSearch } from "@tanstack/react-router";
+import { Link, useNavigate, useSearch } from "@tanstack/react-router";
 import {
   ArrowUp,
   BriefcaseBusiness,
   Contact,
   FolderKanban,
+  Globe,
   Home,
   Menu,
   UserRound,
   X,
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
+import { BookingDrawer, QuickContact } from "@/components/QuickContact";
 import { Button } from "@/components/ui/button";
 import { languages, portfolioCopy, type Language } from "@/lib/portfolio-copy";
 import { pageOrder, pagePaths, siteCopy, type PageKey } from "@/lib/site-pages";
@@ -25,7 +27,9 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
   const lang = useLang();
   const s = siteCopy[lang];
   const c = portfolioCopy[lang];
+  const navigate = useNavigate();
   const [open, setOpen] = useState(false);
+  const [booking, setBooking] = useState(false);
   const [showTop, setShowTop] = useState(false);
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -58,21 +62,26 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
     </nav>
   );
   const langSwitch = (
-    <div role="group" aria-label={c.language} className="flex flex-wrap gap-1">
-      {(Object.keys(languages) as Language[]).map((l) => (
-        <Link
-          key={l}
-          to="."
-          search={{ lang: l }}
-          resetScroll={false}
-          aria-label={languages[l]}
-          aria-pressed={l === lang}
-          className={`lang-chip ${l === lang ? "is-active" : ""}`}
-        >
-          {l.toUpperCase()}
-        </Link>
-      ))}
-    </div>
+    <label className="lang-select">
+      <Globe className="size-4 shrink-0" aria-hidden="true" />
+      <span className="sr-only">{c.language}</span>
+      <select
+        value={lang}
+        onChange={(event) =>
+          navigate({
+            to: ".",
+            search: { lang: event.target.value as Language },
+            resetScroll: false,
+          })
+        }
+      >
+        {(Object.keys(languages) as Language[]).map((l) => (
+          <option key={l} value={l}>
+            {languages[l]}
+          </option>
+        ))}
+      </select>
+    </label>
   );
   const monogram = (
     <Link to="/" search={{ lang }} className="gd-box" aria-label="Ginelle Doubek">
@@ -89,6 +98,9 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
         {monogram}
         <div className="mt-16">{nav}</div>
         <div className="mt-8 px-3">{langSwitch}</div>
+        <div className="mt-8 px-1">
+          <QuickContact lang={lang} onBook={() => setBooking(true)} />
+        </div>
       </aside>
       <header className="sticky top-0 z-50 flex items-center justify-between border-b border-border bg-background/90 px-4 py-3 backdrop-blur-xl lg:hidden">
         {monogram}
@@ -98,7 +110,16 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
         {open && (
           <div className="absolute inset-x-0 top-full border-b border-border bg-background p-4 shadow-lg">
             {nav}
-            <div className="mt-4">{langSwitch}</div>
+            <div className="mt-4 max-w-48">{langSwitch}</div>
+            <div className="mt-5 max-w-64">
+              <QuickContact
+                lang={lang}
+                onBook={() => {
+                  setOpen(false);
+                  setBooking(true);
+                }}
+              />
+            </div>
           </div>
         )}
       </header>
@@ -118,6 +139,7 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
           </div>
         </footer>
       </div>
+      <BookingDrawer lang={lang} open={booking} onOpenChange={setBooking} />
       {showTop && (
         <Button size="icon" aria-label={c.top} title={c.top} className="fixed bottom-5 right-5 z-40 rounded-full" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
           <ArrowUp />

@@ -1856,6 +1856,11 @@ export type BookingCopy = {
   comingSoon: string;
   emailInstead: string;
   cta: string;
+  /** Side panel: heading, short button labels and the drawer intro */
+  quickContact: string;
+  bookShort: string;
+  emailMe: string;
+  panelText: string;
 };
 
 export const bookingCopy: Record<Language, BookingCopy> = {
@@ -1868,6 +1873,11 @@ export const bookingCopy: Record<Language, BookingCopy> = {
     comingSoon: "My booking page is coming very soon ⏳",
     emailInstead: "Email me in the meantime",
     cta: "Book a 20-min call",
+    quickContact: "Get in touch",
+    bookShort: "Book a call",
+    emailMe: "Email me",
+    panelText:
+      "Pick a free slot in your timezone. The Google Meet invite arrives by email right away.",
   },
   de: {
     kicker: "📅 KalenDaria",
@@ -1878,6 +1888,11 @@ export const bookingCopy: Record<Language, BookingCopy> = {
     comingSoon: "Meine Buchungsseite ist bald verfügbar ⏳",
     emailInstead: "Schreiben Sie mir in der Zwischenzeit eine E-Mail",
     cta: "20-Min.-Gespräch buchen",
+    quickContact: "Kontakt",
+    bookShort: "Termin buchen",
+    emailMe: "E-Mail schreiben",
+    panelText:
+      "Wählen Sie einen freien Termin in Ihrer Zeitzone. Die Google-Meet-Einladung kommt sofort per E-Mail.",
   },
   fr: {
     kicker: "📅 KalenDaria",
@@ -1888,6 +1903,11 @@ export const bookingCopy: Record<Language, BookingCopy> = {
     comingSoon: "Ma page de réservation arrive très bientôt ⏳",
     emailInstead: "Écrivez-moi en attendant",
     cta: "Réserver un appel de 20 min",
+    quickContact: "Me contacter",
+    bookShort: "Réserver un appel",
+    emailMe: "M’écrire",
+    panelText:
+      "Choisissez un créneau libre dans votre fuseau horaire. L’invitation Google Meet arrive aussitôt par e-mail.",
   },
   it: {
     kicker: "📅 KalenDaria",
@@ -1898,5 +1918,10 @@ export const bookingCopy: Record<Language, BookingCopy> = {
     comingSoon: "La mia pagina di prenotazione arriverà a breve ⏳",
     emailInstead: "Nel frattempo scrivimi un’e-mail",
     cta: "Prenota una chiamata di 20 min",
+    quickContact: "Contattami",
+    bookShort: "Prenota una chiamata",
+    emailMe: "Scrivimi",
+    panelText:
+      "Scegli un orario libero nel tuo fuso orario. L’invito Google Meet arriva subito via e-mail.",
   },
 };
