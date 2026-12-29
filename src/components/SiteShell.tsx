@@ -76,8 +76,9 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
         }
       >
         {(Object.keys(languages) as Language[]).map((l) => (
-          <option key={l} value={l}>
-            {languages[l]}
+          // Short codes (EN, DE…) in the menu; the full name is read out by screen readers
+          <option key={l} value={l} aria-label={languages[l]} title={languages[l]}>
+            {l.toUpperCase()}
           </option>
         ))}
       </select>
@@ -95,9 +96,11 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
         <a href="#main-content">{c.skip}</a>
       </Button>
       <aside className="side-rail hidden lg:flex">
-        {monogram}
-        <div className="mt-16">{nav}</div>
-        <div className="mt-8 px-3">{langSwitch}</div>
+        <div className="flex flex-col items-center gap-4">
+          {monogram}
+          {langSwitch}
+        </div>
+        <div className="mt-10">{nav}</div>
         <div className="mt-8 px-1">
           <QuickContact lang={lang} onBook={() => setBooking(true)} />
         </div>
