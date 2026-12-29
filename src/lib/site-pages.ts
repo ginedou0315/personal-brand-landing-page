@@ -8,7 +8,7 @@ export const pagePaths = {
   about: "/about",
   contact: "/contact",
 } as const;
-export const pageOrder: PageKey[] = ["home", "resume", "projects", "about", "contact"];
+export const pageOrder: PageKey[] = ["about", "home", "resume", "projects", "contact"];
 
 type PageText = { label: string; title: string; description: string };
 type SiteCopy = {
