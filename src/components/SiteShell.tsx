@@ -84,9 +84,33 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
       </select>
     </label>
   );
-  const monogram = (
-    <Link to="/" search={{ lang }} className="gd-box" aria-label="Ginelle Doubek">
-      GD
+  // Logo: script GD with a three-step "flow" line (automation, processes)
+  // Called once per place (side panel, phone header) so each SVG gradient gets its own id
+  const monogram = (place: "rail" | "header") => (
+    <Link to="/" search={{ lang }} className="gd-logo" aria-label="Ginelle Doubek">
+      <span className="gd-letters name-gradient" aria-hidden="true">
+        GD
+      </span>
+      <svg className="gd-flow" viewBox="0 0 74 12" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient
+            id={`gd-flow-${place}`}
+            gradientUnits="userSpaceOnUse"
+            x1="6"
+            y1="6"
+            x2="68"
+            y2="6"
+          >
+            <stop offset="0" style={{ stopColor: "var(--color-primary)" }} />
+            <stop offset="0.55" style={{ stopColor: "var(--color-orchid)" }} />
+            <stop offset="1" style={{ stopColor: "var(--color-accent)" }} />
+          </linearGradient>
+        </defs>
+        <path d="M6 6 H68" stroke={`url(#gd-flow-${place})`} strokeWidth="2" />
+        <circle cx="6" cy="6" r="4" className="gd-dot gd-dot-1" />
+        <circle cx="37" cy="6" r="4" className="gd-dot gd-dot-2" />
+        <circle cx="68" cy="6" r="4" className="gd-dot gd-dot-3" />
+      </svg>
     </Link>
   );
 
@@ -97,7 +121,7 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
       </Button>
       <aside className="side-rail hidden lg:flex">
         <div className="flex flex-col items-center gap-4">
-          {monogram}
+          {monogram("rail")}
           {langSwitch}
         </div>
         <div className="mt-10">{nav}</div>
@@ -106,7 +130,7 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
         </div>
       </aside>
       <header className="sticky top-0 z-50 flex items-center justify-between border-b border-border bg-background/90 px-4 py-3 backdrop-blur-xl lg:hidden">
-        {monogram}
+        {monogram("header")}
         <Button variant="outline" size="icon" aria-label={s.menu} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
           {open ? <X /> : <Menu />}
         </Button>
