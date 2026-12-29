@@ -5,6 +5,7 @@ import {
   ArrowUpRight,
   BarChart3,
   BriefcaseBusiness,
+  CalendarDays,
   Check,
   Code2,
   Copy,
@@ -38,6 +39,7 @@ import {
   technicalSkills,
 } from "@/lib/portfolio-content";
 import {
+  bookingCopy,
   ginnyCopy,
   homeIntroCopy,
   languageSearch,
@@ -558,6 +560,12 @@ export function ContactSection({ lang }: { lang: Language }) {
               ))}
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <Button asChild size="lg" className="h-auto whitespace-normal py-3.5">
+                <a href="#book">
+                  <CalendarDays />
+                  {bookingCopy[lang].cta}
+                </a>
+              </Button>
               <Button asChild size="lg" className="h-auto whitespace-normal py-3.5">
                 <a href={LINKEDIN} target="_blank" rel="noreferrer">
                   <Linkedin />

@@ -1846,3 +1846,57 @@ export const homeIntroCopy = {
     ]
   }
 } as const;
+
+export type BookingCopy = {
+  kicker: string;
+  title: string;
+  text: string;
+  frameTitle: string;
+  openInNewTab: string;
+  comingSoon: string;
+  emailInstead: string;
+  cta: string;
+};
+
+export const bookingCopy: Record<Language, BookingCopy> = {
+  en: {
+    kicker: "📅 KalenDaria",
+    title: "Book a 20-minute call 👋",
+    text: "Pick a time that suits you. You’ll see my free slots in your own timezone, and a Google Meet invite lands in your inbox right away. I built this booking app myself with Google Apps Script and Google Calendar ✨",
+    frameTitle: "KalenDaria booking page",
+    openInNewTab: "Open the booking page in a new tab",
+    comingSoon: "My booking page is coming very soon ⏳",
+    emailInstead: "Email me in the meantime",
+    cta: "Book a 20-min call",
+  },
+  de: {
+    kicker: "📅 KalenDaria",
+    title: "Buchen Sie ein 20-minütiges Gespräch 👋",
+    text: "Wählen Sie einen passenden Termin. Meine freien Zeiten werden in Ihrer Zeitzone angezeigt, und die Google-Meet-Einladung kommt sofort per E-Mail. Diese Buchungs-App habe ich selbst mit Google Apps Script und Google Calendar gebaut ✨",
+    frameTitle: "KalenDaria Buchungsseite",
+    openInNewTab: "Buchungsseite in neuem Tab öffnen",
+    comingSoon: "Meine Buchungsseite ist bald verfügbar ⏳",
+    emailInstead: "Schreiben Sie mir in der Zwischenzeit eine E-Mail",
+    cta: "20-Min.-Gespräch buchen",
+  },
+  fr: {
+    kicker: "📅 KalenDaria",
+    title: "Réservez un appel de 20 minutes 👋",
+    text: "Choisissez le créneau qui vous convient. Mes disponibilités s’affichent dans votre fuseau horaire et l’invitation Google Meet arrive aussitôt dans votre boîte mail. J’ai créé cette application de réservation moi-même avec Google Apps Script et Google Agenda ✨",
+    frameTitle: "Page de réservation KalenDaria",
+    openInNewTab: "Ouvrir la page de réservation dans un nouvel onglet",
+    comingSoon: "Ma page de réservation arrive très bientôt ⏳",
+    emailInstead: "Écrivez-moi en attendant",
+    cta: "Réserver un appel de 20 min",
+  },
+  it: {
+    kicker: "📅 KalenDaria",
+    title: "Prenota una chiamata di 20 minuti 👋",
+    text: "Scegli l’orario che preferisci. Vedrai le mie disponibilità nel tuo fuso orario e l’invito Google Meet arriverà subito nella tua casella di posta. Ho creato io stessa questa app di prenotazione con Google Apps Script e Google Calendar ✨",
+    frameTitle: "Pagina di prenotazione KalenDaria",
+    openInNewTab: "Apri la pagina di prenotazione in una nuova scheda",
+    comingSoon: "La mia pagina di prenotazione arriverà a breve ⏳",
+    emailInstead: "Nel frattempo scrivimi un’e-mail",
+    cta: "Prenota una chiamata di 20 min",
+  },
+};
