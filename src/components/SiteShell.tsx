@@ -63,7 +63,7 @@ export function SiteShell({ page, children }: { page: PageKey; children: ReactNo
   );
   const langSwitch = (
     <label className="lang-select">
-      <Globe className="size-4 shrink-0" aria-hidden="true" />
+      <Globe className="size-3 shrink-0" aria-hidden="true" />
       <span className="sr-only">{c.language}</span>
       <select
         value={lang}
